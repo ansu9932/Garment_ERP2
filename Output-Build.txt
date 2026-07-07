@@ -1,0 +1,1 @@
+﻿1>------ Build started: Project: garment_erp2, Configuration: Debug Any CPU ------

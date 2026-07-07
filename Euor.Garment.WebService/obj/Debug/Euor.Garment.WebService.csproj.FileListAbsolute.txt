@@ -1,0 +1,5 @@
+D:\garment_erp2\Euor.Garment.WebService\bin\Euor.Garment.WebService.dll
+D:\garment_erp2\Euor.Garment.WebService\bin\Euor.Garment.WebService.pdb
+D:\garment_erp2\Euor.Garment.WebService\obj\Debug\ResolveAssemblyReference.cache
+D:\garment_erp2\Euor.Garment.WebService\obj\Debug\Euor.Garment.WebService.dll
+D:\garment_erp2\Euor.Garment.WebService\obj\Debug\Euor.Garment.WebService.pdb

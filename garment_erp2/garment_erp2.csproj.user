@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <ReferencePath>C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\</ReferencePath>
+    <PublishUrlHistory>C:\inetpub\|E:\ERP BACKUP\|ftp://192.168.2.21/testgarment/|ftp://192.168.2.21/d:/|http://192.168.2.21/testerp/</PublishUrlHistory>
+    <InstallUrlHistory>\\192.168.2.21\ERP setup\|http://192.168.2.21/testerp/|\\192.168.2.21\testerp\|http://www/eurotrs.com/publish.html/|http://www./eurotrs.com/</InstallUrlHistory>
+    <SupportUrlHistory>http://www/eurotrs.com/publish.html/|http://www./eurotrs.com/</SupportUrlHistory>
+    <UpdateUrlHistory>http://www/eurotrs.com/publish.html/|http://www./eurotrs.com/|\\192.168.2.21\testgarment\</UpdateUrlHistory>
+    <BootstrapperUrlHistory>\\servereuro\testgarment\</BootstrapperUrlHistory>
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>true</VerifyUploadedFiles>
+    <ProjectView>ShowAllFiles</ProjectView>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+    <ErrorReportUrlHistory />
+  </PropertyGroup>
+</Project>

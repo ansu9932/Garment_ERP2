@@ -1,0 +1,14 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ReferencePath>C:\Program Files (x86)\Business Objects\Common\2.8\managed\</ReferencePath>
+    <PublishUrlHistory>ftp://192.168.2.21/testgarment/|ftp://192.168.2.21/d:/|http://192.168.2.21/testerp/|www\\192.168.2.21\testerp\|\\192.168.2.21\testerp\</PublishUrlHistory>
+    <InstallUrlHistory>http://192.168.2.21/testerp/|\\192.168.2.21\testerp\|http://www/eurotrs.com/publish.html/|http://www./eurotrs.com/|http://www./eurotrs./</InstallUrlHistory>
+    <SupportUrlHistory>http://www/eurotrs.com/publish.html/|http://www./eurotrs.com/</SupportUrlHistory>
+    <UpdateUrlHistory>http://www/eurotrs.com/publish.html/|http://www./eurotrs.com/|\\192.168.2.21\testgarment\</UpdateUrlHistory>
+    <BootstrapperUrlHistory>\\servereuro\testgarment\</BootstrapperUrlHistory>
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>true</VerifyUploadedFiles>
+    <ProjectView>ProjectFiles</ProjectView>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+</Project>
