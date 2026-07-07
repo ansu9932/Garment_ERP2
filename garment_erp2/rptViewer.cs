@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -271,14 +271,25 @@ namespace garment_erp2
                     rpt.Load(Application.StartupPath + "/Report/" + rpttype + ".rpt");
                 }
 
-                LogOn(rpt);
-                //rpt.SetDatabaseLogon("", "", Application.StartupPath + ConfigurationSettings.AppSettings["DB_Name"].ToString(), Application.StartupPath + ConfigurationSettings.AppSettings["DB_Name"].ToString());
-                //ConInfo.ConnectionInfo.UserID = "";
-                //ConInfo.ConnectionInfo.Password = "access001";
-                //ConInfo.ConnectionInfo.DatabaseName = Application.StartupPath + "DB.mdf";
-                //ConInfo.ConnectionInfo.ServerName = Application.StartupPath + "DB.mdf";
-                //rpt.Database.Tables[0].ApplyLogOnInfo(ConInfo);
-                rpt.SetDataSource(dt);
+                if (isFabricPurchaseReport)
+                {
+                    // Push-model embedded reports must NOT have a database logon applied.
+                    // Applying LogOn forces Crystal to replace the saved connection
+                    // ("Failed to load database information"). Instead, push the
+                    // DataTable using the schema-matching helper.
+                    SetFabricPurchaseReportDataSource(rpt, dt, "fabricbookingdetails2");
+                }
+                else
+                {
+                    LogOn(rpt);
+                    //rpt.SetDatabaseLogon("", "", Application.StartupPath + ConfigurationSettings.AppSettings["DB_Name"].ToString(), Application.StartupPath + ConfigurationSettings.AppSettings["DB_Name"].ToString());
+                    //ConInfo.ConnectionInfo.UserID = "";
+                    //ConInfo.ConnectionInfo.Password = "access001";
+                    //ConInfo.ConnectionInfo.DatabaseName = Application.StartupPath + "DB.mdf";
+                    //ConInfo.ConnectionInfo.ServerName = Application.StartupPath + "DB.mdf";
+                    //rpt.Database.Tables[0].ApplyLogOnInfo(ConInfo);
+                    rpt.SetDataSource(dt);
+                }
                 if (paperorientation == "P") { rpt.PrintOptions.PaperOrientation = CrystalDecisions.Shared.PaperOrientation.Portrait; }
                 else if (paperorientation == "L") { rpt.PrintOptions.PaperOrientation = CrystalDecisions.Shared.PaperOrientation.Landscape; }
 
@@ -333,7 +344,7 @@ namespace garment_erp2
                 errors.Add("Report tables: " + ex.Message);
             }
 
-            throw new Exception("Fabric purchase report datasource set korte parlam na." + Environment.NewLine
+            throw new Exception("Unable to set the fabric purchase report datasource." + Environment.NewLine
                 + "Report tables: " + GetReportTableList(report) + Environment.NewLine
                 + "Data columns: " + GetDataColumnList(compatibleSource) + Environment.NewLine
                 + string.Join(Environment.NewLine, errors.ToArray()));
