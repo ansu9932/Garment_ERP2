@@ -77631,7 +77631,7 @@ namespace garment_erp2.App_Code
 		
 		private System.Nullable<int> _lpono;
 		
-		private System.Nullable<int> _moq;
+		private System.Nullable<decimal> _moq;
 		
 		private string _SHIPPINGDATE;
 		
@@ -77733,7 +77733,7 @@ namespace garment_erp2.App_Code
     partial void OnlpoitemidChanged();
     partial void OnlponoChanging(System.Nullable<int> value);
     partial void OnlponoChanged();
-    partial void OnmoqChanging(System.Nullable<int> value);
+    partial void OnmoqChanging(System.Nullable<decimal> value);
     partial void OnmoqChanged();
     partial void OnSHIPPINGDATEChanging(string value);
     partial void OnSHIPPINGDATEChanged();
@@ -77876,9 +77876,9 @@ namespace garment_erp2.App_Code
 			}
 		}
 		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_moq", DbType="Int")]
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_moq", DbType="Decimal(18,2)")]
 		[global::System.Runtime.Serialization.DataMemberAttribute(Order=3)]
-		public System.Nullable<int> moq
+		public System.Nullable<decimal> moq
 		{
 			get
 			{
