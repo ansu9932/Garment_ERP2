@@ -299,7 +299,7 @@ namespace garment_erp2.fabric
                 currencyid = Convert.ToInt32(ddlcurrency.SelectedValue.ToString()),
                 currencyname = ddlcurrency.Text.ToUpper(),
                 inusedunitprice = Convert.ToDecimal(txtprice.Text),
-                moq = Convert.ToInt32(txtorderqty.Text),
+                moq = Convert.ToDecimal(txtorderqty.Text),
                 etfno = txtetfno.Text.Trim(),
                 vesselsailingdate = Convert.ToString(Convert.ToDateTime(dptfrom.Text).ToString("dd/MMM/yyyy")),
                 reserveqty = Convert.ToInt32(txtorderqty.Text),
@@ -369,7 +369,6 @@ namespace garment_erp2.fabric
             //delete by lpoitemid
 
             erpdbDataContext context = new erpdbDataContext(@"Data Source=172.16.2.21,1433;Initial Catalog=trouser;User ID=erp_client;Password=Q7#mR2_vL9@pX4sK");
-            gvgeneratelpo.DataSource = null;
             try
             {
                 if (DialogResult.Yes == MessageBox.Show("You want to delete this record?", "Delete Record?", MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2))

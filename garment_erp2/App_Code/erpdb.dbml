@@ -3197,7 +3197,7 @@
     <Type Name="fabricpurchaseitemorderlist">
       <Column Name="lpoitemid" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
       <Column Name="lpono" Type="System.Int32" DbType="Int" CanBeNull="true" />
-      <Column Name="moq" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="moq" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
       <Column Name="SHIPPINGDATE" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
       <Column Name="reserveqty" Type="System.Int32" DbType="Int" CanBeNull="true" />
       <Column Name="invoiceqty" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
